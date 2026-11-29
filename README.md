@@ -34,11 +34,11 @@ yea.. ok bayayaye
 <details>
   <summary> extra info </summary>
   <sub>
-   ⠀⠀
+   ⠀⠀ 
     hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing
     <br><br>
     i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends
-     ⠀⠀
+     ⠀⠀  
   </sub>
 </details>
 </div>
@@ -47,8 +47,6 @@ yea.. ok bayayaye
   <details close>
     <summary>⠀ tomodachi </summary>
     <p>
-
-i have kind and wonderful friends
 
 [yourpulchritude](https://github.com/yourpulchritude) , [sunstardiamond](https://github.com/SunstarDiamond) , [angel0fsloth](https://github.com/angel0fsloth) , [muttk1n](https://github.com/muttk1n) , [witherhalo](https://github.com/witherhalo) , [pwppy](https://github.com/pwppy) , [artistleafribbon](https://github.com/ArtistsLeafRibbon) , [skylaryeon](https://github.com/skylaryeon) , [77crescentmoon](https://github.com/77crescentmoon)   
 <sub>   +follow backs </sub>  
