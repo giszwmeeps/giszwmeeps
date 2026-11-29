@@ -15,14 +15,14 @@
 
 <div align="center">
   
-$\color{#F9C439}{\text{haiyo!    }}$
-$\color{#F9C439}{\text{mainly known mainly as Yeosin or gis;meep in the internet  }}$
-$\color{#F9C439}{\text{you can call me gis, gipp, or yeo  }}$
-$\color{#F9C439}{\text{meep is my sona's name  }}$
-$\color{#F9C439}{\text{my pupsona's name is gipp! gip for short LOL  }}$
-$\color{#F9C439}{\text{yaa,,  }}$
-$\color{#F9C439}{\text{oh also my discord is meepstaracc.io  }}$
-$\color{#F9C439}{\text{wip/lazy github}}$
+$\color{#F9C439}{\text{haiyo!    }}$  
+$\color{#F9C439}{\text{mainly known mainly as Yeosin or gis;meep in the internet  }}$  
+$\color{#F9C439}{\text{you can call me gis, gipp, or yeo  }}$  
+$\color{#F9C439}{\text{meep is my sona's name  }}$  
+$\color{#F9C439}{\text{my pupsona's name is gipp! gip for short LOL  }}$  
+$\color{#F9C439}{\text{yaa,,  }}$  
+$\color{#F9C439}{\text{oh also my discord is meepstaracc.io  }}$  
+$\color{#F9C439}{\text{wip/lazy github}}$  
   
 yea.. ok bayayaye  
 </div>
