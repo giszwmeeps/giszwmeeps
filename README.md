@@ -78,7 +78,7 @@ yea.. ok bayayaye
 <div align="center">
   <details close>
     <summary>⠀ atabook memories </summary>
--
+i have exams. ill do this later
     
   </details>
 </div>
