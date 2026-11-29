@@ -13,7 +13,7 @@
 (っᵔ◡ᵔ)っ [ata](https://gatewaytoenergy.atabook.org/?page=1) + [prns.cc](https://pronouns.cc/@meepstaracc.io)
 </div>
   
-$\color{#F9C439}{\text{haiyo!    }}$  
+$\color{#F9C439}{\text{haiyo! 
 $\color{#F9C439}{\text{mainly known mainly as Yeosin or gis;meep in the internet  }}$  
 $\color{#F9C439}{\text{you can call me gis, gipp, or yeo  }}$  
 $\color{#F9C439}{\text{meep is my sona's name  }}$  
@@ -21,6 +21,15 @@ $\color{#F9C439}{\text{my pupsona's name is gipp! gip for short LOL  }}$
 $\color{#F9C439}{\text{yaa,,  }}$  
 $\color{#F9C439}{\text{oh also my discord is meepstaracc.io  }}$  
 $\color{#F9C439}{\text{wip/lazy github}}$  
+
+haiyo!  
+mainly known mainly as Yeosin or gis;meep in the internet  
+you can call me gis, gipp, or yeo  
+meep is my sona's name  
+my pupsona's name is gipp! gip for short LOL  
+yaa,,  
+oh also my discord is meepstaracc.io  
+wip/lazy github  
   
 yea.. ok bayayaye  
 
