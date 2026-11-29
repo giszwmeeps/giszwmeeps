@@ -12,8 +12,6 @@
 
 (っᵔ◡ᵔ)っ [ata](https://gatewaytoenergy.atabook.org/?page=1) + [prns.cc](https://pronouns.cc/@meepstaracc.io)
 </div>
-
-<div align="center">
   
 $\color{#F9C439}{\text{haiyo!    }}$  
 $\color{#F9C439}{\text{mainly known mainly as Yeosin or gis;meep in the internet  }}$  
@@ -25,7 +23,6 @@ $\color{#F9C439}{\text{oh also my discord is meepstaracc.io  }}$
 $\color{#F9C439}{\text{wip/lazy github}}$  
   
 yea.. ok bayayaye  
-</div>
 
 <div align="center">
 
