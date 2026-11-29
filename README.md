@@ -59,22 +59,19 @@ yea.. ok bayayaye
   <details close>
     <summary>⠀ ponytown & regi </summary>
     <p>
-<h2>︵︵︵ ๑ ♡ ๑ ︵︵︵</h2>
-      <p>⠀<p>
 <p>usually afk/offtab or have chat off.</p>  
 <p>i often cuddle everyone i see open for
   c+h</p>
 <p>
     <p>⠀<p>
 <div align=>
-<h2>︵︵︵︵︵︵︵︵︵︵︵︵</h2>
-      <p>⠀<p>
+    <p>
   <p>OME object of my eye</p>
 </div>
   <p> PAW paws across the world</p>
   <p> PON gachapon</p>
-  <p>HM : SSC DSS TWINKLES [AG-NS](https://github.com/AG-NS)</p>
-   <p>⠀<p>
+  <p>HM : SSC DSS TWINKLES AG-NS</p>
+    <p>
 </div>
 
 
