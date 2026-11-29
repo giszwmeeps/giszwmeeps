@@ -21,7 +21,7 @@ meep is my sona's name
 my pupsona's name is gipp! gip for short LOL  
 yaa,,  
 oh also my discord is meepstaracc.io  
-$\color{#ab5e5e}{\text{wip/lazy github  }$$
+$\color{#ab5e5e}{\text{wip/lazy github  }}$
   
 yea.. ok bayayaye  
 
