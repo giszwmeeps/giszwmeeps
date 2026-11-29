@@ -77,7 +77,7 @@ yea.. ok bayayaye
 
 <div align="center">
   <details close>
-    <summary>⠀ dni </summary>
+    <summary>⠀ atabook memories </summary>
 -
     
   </details>
