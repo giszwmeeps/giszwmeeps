@@ -59,6 +59,7 @@ yea.. ok bayayaye
   <details close>
     <summary>⠀ ponytown & regi </summary>
     <p>
+          <br><br>
 <p>usually afk/offtab or have chat off.</p>  
 <p>i often cuddle everyone i see open for
   c+h</p>
@@ -71,7 +72,7 @@ yea.. ok bayayaye
   <p> PAW paws across the world</p>
   <p> PON gachapon</p>
   <p>HM : SSC DSS TWINKLES AG-NS</p>
-    <p>
+    <p>     <br><br>
 </div>
 
 
