@@ -31,15 +31,16 @@ yea.. ok bayayaye
 </div>
 
 <div align="center">
-  <details close>
-    <summary>⠀ extra info </summary>
-    <p>
-
-hai im chindo (chinese-indonesian)   kemonomimi/inumimi   deredere  any pronouns  minimal/censored swearing
-
-    i love burgers
-    
-  </details>
+<details>
+  <summary> extra info </summary>
+  <p>
+    <sup><sub>
+      hai im chindo (chinese-indonesian) &nbsp;&nbsp;&nbsp;&nbsp; kemonomimi/inumimi &nbsp;&nbsp;&nbsp;&nbsp; deredere &nbsp;&nbsp;&nbsp;&nbsp; any pronouns &nbsp;&nbsp;&nbsp;&nbsp; minimal/censored swearing
+      <br><br>
+      i love burgers
+    </sub></sup>
+  </p>
+</details>
 </div>
 
 <div align="center">
