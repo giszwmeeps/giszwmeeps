@@ -37,7 +37,7 @@ yea.. ok bayayaye
 
 hai im chindo (chinese-indonesian)   kemonomimi/inumimi   deredere  any pronouns  minimal/censored swearing
 
-    <p>⠀<p>
+    i love burgers
     
   </details>
 </div>
