@@ -35,10 +35,12 @@ yea.. ok bayayaye
   <summary> extra info </summary>
   <sub>
    ⠀⠀ 
+   ⠀⠀ 
     hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing
     <br><br>
     i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends
      ⠀⠀  
+       ⠀⠀ 
   </sub>
 </details>
 </div>
