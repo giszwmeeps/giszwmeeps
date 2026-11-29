@@ -35,9 +35,9 @@ yea.. ok bayayaye
   <summary> extra info </summary>
   <sub>
     <br><br>
-    hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing
+    hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing ⠀⠀ ⠀⠀enfp
     <br><br>
-    i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends
+    i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
     <br><br>
   </sub>
 </details>
