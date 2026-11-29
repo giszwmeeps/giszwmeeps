@@ -32,6 +32,18 @@ yea.. ok bayayaye
 
 <div align="center">
   <details close>
+    <summary>⠀ extra info </summary>
+    <p>
+
+hai im chindo (chinese-indonesian)   kemonomimi/inumimi   deredere  any pronouns  minimal/censored swearing
+
+    <p>⠀<p>
+    
+  </details>
+</div>
+
+<div align="center">
+  <details close>
     <summary>⠀ tomodachi </summary>
     <p>
 
