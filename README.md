@@ -14,16 +14,20 @@
 
 <img align="right" width="380" height="190" alt="Screenshot 2026-11-27 211814" src="https://github.com/user-attachments/assets/d3f77de1-c146-40ae-b0c4-573d71283342" />
     <br>
-haiyo!  
-mainly known mainly as Yeosin or gis;meep in the internet  
-you can call me gis, gipp, or yeo  
-meep is my sona's name  
-my pupsona's name is gipp! gip for short LOL  
-yaa,,  
-oh also my discord is meepstaracc.io  
-wip/lazy github  
-  
-yea.. ok bayayaye    
+<table>
+  <tr>
+    <td>
+      haiyo!<br>
+      mainly known mainly as Yeosin or gis;meep in the internet<br>
+      you can call me gis, gipp, or yeo<br>
+      meep is my sona's name<br>
+      my pupsona's name is gipp! gip for short LOL<br>
+      yaa,,<br>
+      oh also my discord is meepstaracc.io<br>
+      wip/lazy github<br><br>
+      yea.. ok bayayaye
+    </td>
+    <td>    
 </div>
 
 <br clear="right"/>
