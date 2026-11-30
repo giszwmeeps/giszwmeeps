@@ -26,7 +26,7 @@
       oh also my discord is meepstaracc.io<br>
       wip/lazy github<br><br>
       yea.. ok bayayaye
-      <br>
+      <br><br>
     </td>
   </tr>
 </table>
