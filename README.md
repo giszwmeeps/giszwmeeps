@@ -1,5 +1,3 @@
-<img width="443" height="329" alt="Screenshot 2026-11-29 224128" src="https://github.com/user-attachments/assets/cb789461-5ab7-4665-b27a-67e200e4fd3b" />
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=300&size=16&pause=8000&color=F4C325&center=true&vCenter=true&repeat=true&hide_cursor=true&width=900&lines=Shimmering+and+shining!"/>
 </p>
 
