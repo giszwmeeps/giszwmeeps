@@ -41,6 +41,7 @@
   
 ⠀⠀i am a [fujoshi-fudanshi](https://en.wikipedia.org/wiki/Boys%27_love_fandom) ( ◡̀  ̫ ◡́) ✧
 </div>
+<br>
 
 <div align="center">
 <table>
