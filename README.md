@@ -55,6 +55,7 @@
     <br><br>
     i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
     <br><br>
+    <details>
     <summary> extra info </summary>
   <sub>
     <br><br>
