@@ -31,9 +31,6 @@
       yea.. ok bayayaye
       <br><br>
     </td>
-  <td valign="top">
-      <br><br>
-      <img width="300" src="YOUR_IMAGE_URL_HERE" alt="pupsona drawing">
   </tr>
 </table>
 </div>
