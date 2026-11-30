@@ -16,6 +16,7 @@
 <table>
   <tr>
     <td>
+      <br>
       haiyo!<br>
       mainly known mainly as Yeosin or gis;meep in the internet<br>
       you can call me gis, gipp, or yeo<br>
@@ -25,6 +26,7 @@
       oh also my discord is meepstaracc.io<br>
       wip/lazy github<br><br>
       yea.. ok bayayaye
+      <br>
     </td>
   </tr>
 </table>
