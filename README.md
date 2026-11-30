@@ -58,11 +58,17 @@
     <details>
     <summary> kinlist </summary>
   <sub>
+    <table>
+  <tr>
+    <td>
     <br><br>
     <br>
    ⠀ivory (whitepine) ⠀⠀ivan (alnst) ⠀⠀shima (skip&loafer) ⠀⠀chan-woo (turning,over,a,new,paw) ⠀⠀shisa (chiikawa) mei (lmk) 
     <br><br>
     <br><br>
+    </td>
+  </tr>
+</table>
     </sub>
 </details>
   </sub>
