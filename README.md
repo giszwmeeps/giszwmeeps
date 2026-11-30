@@ -69,7 +69,7 @@
     <summary>  ponytown & regi  </summary>
     <br>
     <div align="center">
-I am usually *afk/offtab* or have my chat set **off** (〃´𓎟`〃)  <br> 
+I am usually <i>afk/offtab</i> or have my chat set <b>off</b> (〃´𓎟`〃)  <br> 
 apologies if i dont see you say hi! if you wish to interact with me/have a comment its possible through ata!!
     </div>
   </details>
