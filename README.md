@@ -29,7 +29,7 @@
       my pupsona's name is gipp! gip for short LOL<br>
       yaa,,<br>
       oh also my discord is meepstaracc.io<br>
-      wip/lazy github<br><br>
+      finally did my github layout, arnt i cute?<br><br>
       yea.. ok bayayaye
       <br><br>
     </td>
