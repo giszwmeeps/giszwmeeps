@@ -57,9 +57,9 @@ i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp 
 <br><br>
 <details>
 <summary> kinlist </summary>
-
+<br><br>
 ⠀ivory (whitepine) ⠀⠀ivan (alnst) ⠀⠀shima (skip&loafer) ⠀⠀chan-woo (turning over a new paw) ⠀⠀shisa (chiikawa) ⠀⠀mei (lmk) 
-
+<br><br>
 </details>
 </details>
 </div>
