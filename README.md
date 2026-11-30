@@ -1,4 +1,4 @@
-  <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=300&size=16&pause=8000&color=F4C325&center=true&vCenter=true&repeat=true&hide_cursor=true&width=900&lines=Shimmering+and+shining!"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=300&size=16&pause=8000&color=F4C325&center=true&vCenter=true&repeat=true&hide_cursor=true&width=900&lines=catch+catch!!+ꉂ૮˵ ᵔ ꈊ ᵔ ˵ ა .ᐟ⸝⸝ ₊˚⊹ "/>
 </p>
 
 
@@ -8,7 +8,7 @@
 
 <div align="center">
 
-(っᵔ◡ᵔ)っ [ata](https://gatewaytoenergy.atabook.org/?page=1) + [prns.cc](https://pronouns.cc/@meepstaracc.io)
+૮(っᵔ◡ᵔ)っ [ata](https://gatewaytoenergy.atabook.org/?page=1) + [prns.cc](https://pronouns.cc/@meepstaracc.io)
 </div>
   <br>
 
@@ -44,7 +44,7 @@
   <summary> extra info </summary>
   <sub>
     <br><br>
-    hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing ⠀⠀ ⠀⠀enfp
+    hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing ⠀⠀ ⠀⠀enfp
     <br><br>
     i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
     <br><br>
@@ -57,7 +57,7 @@
     <summary>⠀ tomodachi </summary>
     <p>
 
-[yourpulchritude](https://github.com/yourpulchritude) , [sunstardiamond](https://github.com/SunstarDiamond) , [angel0fsloth](https://github.com/angel0fsloth) , [muttk1n](https://github.com/muttk1n) , [witherhalo](https://github.com/witherhalo) , [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!</sub>  , [artistleafribbon](https://github.com/ArtistsLeafRibbon) , [skylaryeon](https://github.com/skylaryeon) , [77crescentmoon](https://github.com/77crescentmoon)   
+[yourpulchritude](https://github.com/yourpulchritude) , [sunstardiamond](https://github.com/SunstarDiamond) , [angel0fsloth](https://github.com/angel0fsloth) , [muttk1n](https://github.com/muttk1n) , [witherhalo](https://github.com/witherhalo) , [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!ꉂ ᐡ > ꈊ < ᐡ</sub>  , [artistleafribbon](https://github.com/ArtistsLeafRibbon) , [skylaryeon](https://github.com/skylaryeon) , [77crescentmoon](https://github.com/77crescentmoon)   
 <sub>   +follow backs </sub>  
     
   </details>
