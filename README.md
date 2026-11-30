@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=300&duration=3000&size=16&pause=300&color=F4C325&center=true&vCenter=true&repeat=false&hide_cursor=true&width=900&lines=ireoda+nochigesseo!!><;catch+catch!!;da-da-ra-da-da!+da-da-ra-da-da!!;da-da-ra-da-da+:P;mm-mm-mm,+baby!;da-da-ra-da-da!+da-da-ra-da-da!;da-da-ra-da-da!;YENA+(Catch+Catch)+(Romanized)"/>  
+<img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=300&duration=3000&size=16&pause=300&color=F4C325&center=true&vCenter=true&repeat=false&hide_cursor=true&width=900&lines=ireoda+nochigesseo!!><;catch+catch!!;da-da-ra-da-da!+da-da-ra-da-da!!;da-da-ra-da-da+:P;mm-mm-mm,+baby!;da-da-ra-da-da!+da-da-ra-da-da!;da-da-ra-da-da!;YENA+(Catch+Catch)+(Romanized)"/>  
 </div>
-  <div align="center">
+<div align="center">
 ꉂ૮ ˵ ᵔ ꈊ ᵔ ˵ ა .ᐟ ⸝⸝ ₊ ˚ ⊹
 </div>
 </p>
@@ -15,99 +15,103 @@
 
 ૮(っᵔ◡ᵔ)っ [ata](https://gatewaytoenergy.atabook.org/?page=1) + [prns.cc](https://pronouns.cc/@meepstaracc.io)
 </div>
-  <br>
+<br>
 
 <img align="right" width="380" height="190" alt="Screenshot 2026-11-27 211814" src="https://github.com/user-attachments/assets/d3f77de1-c146-40ae-b0c4-573d71283342" />
 <table>
-  <tr>
-    <td>
-      <br>
-      haiyo!<br>
-      mainly known mainly as Yeosin or gis;meep in the internet<br>
-      you can call me gis, gipp, or yeo<br>
-      meep is my sona's name<br>
-      my pupsona's name is gipp! gip for short LOL<br>
-      yaa,,<br>
-      oh also my discord is meepstaracc.io<br>
-      <sub>finally did my github layout, arnt i cute?</sub> <br><br>
-      yea.. ok bayayaye
-      <br><br>
-    </td>
-  </tr>
+<tr>
+<td>
+ <br>
+ haiyo!<br>
+ mainly known mainly as Yeosin or gis;meep in the internet<br>
+ you can call me gis, gipp, or yeo<br>
+ meep is my sona's name<br>
+ my pupsona's name is gipp! gip for short LOL<br>
+ yaa,,<br>
+ oh also my discord is meepstaracc.io<br>
+ <sub>finally did my github layout, arnt i cute?</sub> <br><br>
+ yea.. ok bayayaye
+ <br><br>
+</td>
+</tr>
 </table>
 </div>
-      <br>
+ <br>
 <div align="center">  
-  i am a <a href="https://en.wikipedia.org/wiki/Boys%27_love_fandom">fujoshi-fudanshi</a> ( ◡̀  ̫ ◡́) ✧
+i am a <a href="https://en.wikipedia.org/wiki/Boys%27_love_fandom">fujoshi-fudanshi</a> ( ◡̀  ̫ ◡́) ✧
 </div>
 <br>      <br>
 
 <div align="center">
 <table>
-  <tr>
-    <td>
+<tr>
+<td>
 <div align="center">
 <details>
-  <summary> extra info </summary>
+<summary> extra info </summary>
+<sub>
+<br><br>
+hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing 
+<br><br>
+i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
+<br><br>
+<details>
+<summary> kinlist </summary>
   <sub>
     <br><br>
-    hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing 
+<table>
+<tr>
+<td>
     <br><br>
-    i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
-    <br><br>
-    <div align="center">
-  <details>
-    <summary>kinlist</summary>
-    <br>
-    ivory (whitepine) &nbsp;&nbsp; ivan (alnst) &nbsp;&nbsp; shima (skip&loafer)<br>
-    chan-woo (turning,over,a,new,paw) &nbsp;&nbsp; shisa (chiikawa) &nbsp;&nbsp; mei (lmk)
-  </details>
-</div>
-    </td>
-  </tr>
+<br>
+⠀ivory (whitepine) ⠀⠀ivan (alnst) ⠀⠀shima (skip&loafer) ⠀⠀chan-woo (turning,over,a,new,paw) ⠀⠀shisa (chiikawa) mei (lmk) 
+<br><br>
+<br><br>
+</td>
+</tr>
 </table>
+    </sub>
 </details>
-  </sub>
+</sub>
 </details>
 </div>
 
 <div align="center">
-  <details close>
-    <summary>⠀ tomodachi </summary>
-    <p>
+<details close>
+<summary>⠀ tomodachi </summary>
+<p>
 
 Ი𐑼 [yourpulchritude](https://github.com/yourpulchritude) 𓋰 [sunstardiamond](https://github.com/SunstarDiamond) 𓋰 [angel0fsloth](https://github.com/angel0fsloth) 𓋰 [muttk1n](https://github.com/muttk1n) 𓋰 [witherhalo](https://github.com/witherhalo) 𓋰 [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!ꉂ ᐡ > ꈊ < ᐡ</sub>  𓏻 [artistleafribbon](https://github.com/ArtistsLeafRibbon) 𓋰 [skylaryeon](https://github.com/skylaryeon) 𓋰 [77crescentmoon](https://github.com/77crescentmoon) 𓋰 [aristophonic](https://github.com/theresonatingpulse) ᰍ  
 <sub>   +follow backs </sub>  
-    
-  </details>
+
+</details>
 </div>
 
 
 <div align="center">
-  <details>
-    <summary>  ponytown & regi  </summary>
-    <br>
-    <div align="center">
+<details>
+<summary>  ponytown & regi  </summary>
+<br>
+<div align="center">
 I am usually <i>afk/offtab</i> or have my chat set <b>off</b> (〃´𓎟`〃)  <br> 
 apologies if i dont see you say hi! if you wish to interact with me/have a comment its possible through ata!!
-    </div>
-  </details>
+</div>
+</details>
 </div>
 
 
 
 <div align="center">
-  <details close>
-    <summary>⠀ atabook memories </summary>
+<details close>
+<summary>⠀ atabook memories </summary>
 i have exams. ill do this later
-    
-  </details>
+
+</details>
 </div>
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 </div>
-
 
 
 
