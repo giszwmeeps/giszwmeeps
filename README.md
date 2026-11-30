@@ -35,8 +35,6 @@
 </table>
 </div>
 
-<br clear="right"/>
-
 <div align="center">  
   
 ⠀⠀i am a [fujoshi-fudanshi](https://en.wikipedia.org/wiki/Boys%27_love_fandom) ( ◡̀  ̫ ◡́) ✧
