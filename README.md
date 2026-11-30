@@ -64,7 +64,7 @@
     <summary>⠀ tomodachi </summary>
     <p>
 
-[yourpulchritude](https://github.com/yourpulchritude) , [sunstardiamond](https://github.com/SunstarDiamond) , [angel0fsloth](https://github.com/angel0fsloth) , [muttk1n](https://github.com/muttk1n) , [witherhalo](https://github.com/witherhalo) , [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!ꉂ ᐡ > ꈊ < ᐡ</sub>  , [artistleafribbon](https://github.com/ArtistsLeafRibbon) , [skylaryeon](https://github.com/skylaryeon) , [77crescentmoon](https://github.com/77crescentmoon) , [aristophonic](https://github.com/theresonatingpulse)   
+꒰ [yourpulchritude](https://github.com/yourpulchritude) 𓏻 [sunstardiamond](https://github.com/SunstarDiamond) 𓏻 [angel0fsloth](https://github.com/angel0fsloth) 𓏻 [muttk1n](https://github.com/muttk1n) 𓏻 [witherhalo](https://github.com/witherhalo) 𓏻 [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!ꉂ ᐡ > ꈊ < ᐡ</sub>  𓏻 [artistleafribbon](https://github.com/ArtistsLeafRibbon) 𓏻 [skylaryeon](https://github.com/skylaryeon) 𓏻 [77crescentmoon](https://github.com/77crescentmoon) 𓏻 [aristophonic](https://github.com/theresonatingpulse) ꒱  
 <sub>   +follow backs </sub>  
     
   </details>
