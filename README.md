@@ -33,9 +33,6 @@
 </div>
 
 <br clear="right"/>
-    
- 
-  <br>
 
 <div align="center">  
   
