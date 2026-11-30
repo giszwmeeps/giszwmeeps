@@ -38,7 +38,7 @@
 </div>
 
 <div align="center">  
-  <br>
+<br>
 ⠀⠀i am a [fujoshi-fudanshi](https://en.wikipedia.org/wiki/Boys%27_love_fandom) ( ◡̀  ̫ ◡́) ✧
 </div>
 <br>
