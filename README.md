@@ -51,9 +51,9 @@
   <summary> extra info </summary>
   <sub>
     <br><br>
-    hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing ⠀⠀ ⠀⠀enfp
+    hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing 
     <br><br>
-    i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
+    i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
     <br><br>
     kinlist ⠀ivory (whitepine)  ivan (alnst) shima (skip&loafer) chan-woo (turning,over,a,new,paw) shisa (chiikawa) mei (lmk) 
     <br><br>
