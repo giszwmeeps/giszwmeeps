@@ -1,4 +1,4 @@
-  <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=300&size=16&pause=8000&color=F4C325&center=true&vCenter=true&repeat=true&hide_cursor=true&width=900&lines=catch+catch!!"/>  
+  <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=300&size=16&pause=8000&color=F4C325&center=true&vCenter=true&repeat=true&hide_cursor=true&width=900&lines=ireoda+nochigesseo;catch+catch!!"/>  
 <div align="center">
 ꉂ૮ ˵ ᵔ ꈊ ᵔ ˵ ა .ᐟ ⸝⸝ ₊ ˚ ⊹
 </div>
