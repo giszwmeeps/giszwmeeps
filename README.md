@@ -28,6 +28,9 @@
       yea.. ok bayayaye
     </td>
     <td>    
+</td>
+  </tr>
+</table>
 </div>
 
 <br clear="right"/>
