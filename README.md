@@ -22,12 +22,12 @@ yaa,,
 oh also my discord is meepstaracc.io  
 wip/lazy github  
   
-yea.. ok bayayaye  
-</div>
-<br>
-
-<div align="center">
-
+yea.. ok bayayaye    
+</div>  
+<br>  
+  
+<div align="center">  
+  
 ⠀⠀i am a [fujoshi-fudanshi](https://en.wikipedia.org/wiki/Boys%27_love_fandom) ( ◡̀  ̫ ◡́) ✧
 </div>
 
