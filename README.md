@@ -56,11 +56,10 @@ hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡�
 i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
 <br><br>
 <details>
-<summary> kinlist </summary>
+kinlist
 <br><br>
 ⠀ivory (whitepine) ⠀⠀ivan (alnst) ⠀⠀shima (skip&loafer) ⠀⠀chan-woo (turning over a new paw) ⠀⠀shisa (chiikawa) ⠀⠀mei (lmk) 
 <br><br>
-</details>
 
 </details>
 </div>
