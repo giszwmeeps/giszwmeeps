@@ -65,23 +65,20 @@
 
 
 <div align="center">
-  <details close>
-    <summary>⠀ ponytown & regi </summary>
-    <p>
-          <br><br>
-<p>usually afk/offtab or have chat off.</p>  
-<p>i often cuddle everyone i see open for
-  c+h</p>
-<p>
-    <p>⠀<p>
-<div align=>
-    <p>
-  <p>OME object of my eye</p>
-</div>
-  <p> PAW paws across the world</p>
-  <p> PON gachapon</p>
-  <p>HM : SSC DSS TWINKLES AG-NS</p>
-    <p>     <br><br>
+  <details>
+    <summary> ponytown & regi </summary>
+    <br>
+    <div align="left">
+      usually afk/offtab or have chat off.<br>
+      i often cuddle everyone i see open for c+h
+    </div>
+    <div align="right">
+      OME object of my eye<br>
+      PAW paws across the world<br>
+      PON gachapon<br>
+      HM : SSC DSS TWINKLES AG-NS
+    </div>
+  </details>
 </div>
 
 
