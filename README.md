@@ -27,8 +27,6 @@
       wip/lazy github<br><br>
       yea.. ok bayayaye
     </td>
-    <td>    
-</td>
   </tr>
 </table>
 </div>
