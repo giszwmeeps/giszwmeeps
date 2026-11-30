@@ -57,7 +57,7 @@
     <summary>⠀ tomodachi </summary>
     <p>
 
-[yourpulchritude](https://github.com/yourpulchritude) , [sunstardiamond](https://github.com/SunstarDiamond) , [angel0fsloth](https://github.com/angel0fsloth) , [muttk1n](https://github.com/muttk1n) , [witherhalo](https://github.com/witherhalo) , [pwppy](https://github.com/pwppy) , [artistleafribbon](https://github.com/ArtistsLeafRibbon) , [skylaryeon](https://github.com/skylaryeon) , [77crescentmoon](https://github.com/77crescentmoon)   
+[yourpulchritude](https://github.com/yourpulchritude) , [sunstardiamond](https://github.com/SunstarDiamond) , [angel0fsloth](https://github.com/angel0fsloth) , [muttk1n](https://github.com/muttk1n) , [witherhalo](https://github.com/witherhalo) , [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!</sub>  , [artistleafribbon](https://github.com/ArtistsLeafRibbon) , [skylaryeon](https://github.com/skylaryeon) , [77crescentmoon](https://github.com/77crescentmoon)   
 <sub>   +follow backs </sub>  
     
   </details>
