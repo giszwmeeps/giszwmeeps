@@ -23,6 +23,7 @@ oh also my discord is meepstaracc.io
 wip/lazy github  
   
 yea.. ok bayayaye  
+</div>
 
 <div align="center">
 
