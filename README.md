@@ -40,6 +40,7 @@
 ⠀⠀i am a [fujoshi-fudanshi](https://en.wikipedia.org/wiki/Boys%27_love_fandom) ( ◡̀  ̫ ◡́) ✧
 </div>
 
+<div align="center">
 <table>
   <tr>
     <td>
@@ -91,6 +92,7 @@ i have exams. ill do this later
     </td>
   </tr>
 </table>
+</div>
 
 
 
