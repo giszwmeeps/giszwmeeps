@@ -23,13 +23,10 @@ oh also my discord is meepstaracc.io
 wip/lazy github  
   
 yea.. ok bayayaye    
-</div>  
+</div>
 
-  
-<br>
+<br clear="right"/>
 
-  
-  
 <div align="center">  
   
 ⠀⠀i am a [fujoshi-fudanshi](https://en.wikipedia.org/wiki/Boys%27_love_fandom) ( ◡̀  ̫ ◡́) ✧
