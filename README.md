@@ -55,16 +55,14 @@
     <br><br>
     i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
     <br><br>
-    <details>
-    <summary> kinlist </summary>
-    <br><br>
-    <table>
-  <tr>
-    <td>
+    <div align="center">
+  <details>
+    <summary>kinlist</summary>
     <br>
-   ⠀ivory (whitepine) ⠀⠀ivan (alnst) ⠀⠀shima (skip&loafer) ⠀⠀chan-woo (turning,over,a,new,paw) ⠀⠀shisa (chiikawa) mei (lmk) 
-    <br><br>
-    <br><br>
+    ivory (whitepine) &nbsp;&nbsp; ivan (alnst) &nbsp;&nbsp; shima (skip&loafer)<br>
+    chan-woo (turning,over,a,new,paw) &nbsp;&nbsp; shisa (chiikawa) &nbsp;&nbsp; mei (lmk)
+  </details>
+</div>
     </td>
   </tr>
 </table>
