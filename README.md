@@ -10,7 +10,9 @@
 
 (っᵔ◡ᵔ)っ [ata](https://gatewaytoenergy.atabook.org/?page=1) + [prns.cc](https://pronouns.cc/@meepstaracc.io)
 </div>
-  
+
+<img align="right" width="380" height="190" alt="Screenshot 2026-11-27 211814" src="https://github.com/user-attachments/assets/d3f77de1-c146-40ae-b0c4-573d71283342" />
+    <br>
 haiyo!  
 mainly known mainly as Yeosin or gis;meep in the internet  
 you can call me gis, gipp, or yeo  
@@ -21,9 +23,6 @@ oh also my discord is meepstaracc.io
 wip/lazy github  
   
 yea.. ok bayayaye  
-    <br>
-<img width="380" height="190" alt="Screenshot 2026-11-27 211814" src="https://github.com/user-attachments/assets/d3f77de1-c146-40ae-b0c4-573d71283342" />
-    <br>
 
 <div align="center">
 
