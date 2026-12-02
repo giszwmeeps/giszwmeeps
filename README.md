@@ -101,6 +101,6 @@ i have exams. ill do this later
 </div>
 <br>
 <div align="center">
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/1214fe50-2e42-4efb-a7ef-cc638a8b7626" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1214fe50-2e42-4efb-a7ef-cc638a8b7626" />
 </div>
 
