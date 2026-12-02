@@ -100,5 +100,7 @@ i have exams. ill do this later
 </table>
 </div>
 
-
+<div align="center">
+<img width="1080" height="810" alt="image" src="https://github.com/user-attachments/assets/1214fe50-2e42-4efb-a7ef-cc638a8b7626" />
+</div>
 
