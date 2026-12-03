@@ -14,7 +14,6 @@
 <div align="center">
 
 <div align="center">
- <br>
  
 ![](https://komarev.com/ghpvc/?username=giszwmeeps&abbreviated=true&label=⠀adventurers⠀ˊ꒳ˋ⠀&style=plastic&color=FFCA0A)
 </div>
