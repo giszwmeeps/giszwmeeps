@@ -1,4 +1,4 @@
-![](https://komarev.com/ghpvc/?username=giszwmeeps&abbreviated=true&label=adventurers-ˊ-꒳-ˋ͈)
+![](https://komarev.com/ghpvc/?username=giszwmeeps&abbreviated=true&label=adventurers-ˊ꒳ˋ͈)
 
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=300&duration=3000&size=16&pause=300&color=F4C325&center=true&vCenter=true&repeat=false&hide_cursor=true&width=900&lines=ireoda+nochigesseo!!><;catch+catch!!;da-da-ra-da-da!+da-da-ra-da-da!!;da-da-ra-da-da+:P;mm-mm-mm,+baby!;da-da-ra-da-da!+da-da-ra-da-da!;da-da-ra-da-da!;YENA+(Catch+Catch)+(Romanized)"/>  
