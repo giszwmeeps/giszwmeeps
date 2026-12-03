@@ -1,8 +1,4 @@
 <div align="center">
- 
-![](https://komarev.com/ghpvc/?username=giszwmeeps&abbreviated=true&label=⠀adventurers⠀ˊ꒳ˋ⠀&style=plastic&color=FFCA0A)
-</div>
-<div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=300&duration=3000&size=16&pause=300&color=F4C325&center=true&vCenter=true&repeat=false&hide_cursor=true&width=900&lines=ireoda+nochigesseo!!><;catch+catch!!;da-da-ra-da-da!+da-da-ra-da-da!!;da-da-ra-da-da+:P;mm-mm-mm,+baby!;da-da-ra-da-da!+da-da-ra-da-da!;da-da-ra-da-da!;YENA+(Catch+Catch)+(Romanized)"/>  
 </div>
 <div align="center">
@@ -17,6 +13,12 @@
 
 <div align="center">
 
+<div align="center">
+ <br>
+ 
+![](https://komarev.com/ghpvc/?username=giszwmeeps&abbreviated=true&label=⠀adventurers⠀ˊ꒳ˋ⠀&style=plastic&color=FFCA0A)
+</div>
+<br>
 ૮(っᵔ◡ᵔ)っ [ata](https://gatewaytoenergy.atabook.org/?page=1) + [prns.cc](https://pronouns.cc/@meepstaracc.io)
 </div>
 <br>
