@@ -28,8 +28,8 @@
 <tr>
 <td>
  <br>
- haiyo!<br>
- mainly known as Yeosin or gis;meep in the internet(๑•᎑•๑)<br>
+ haiyo! ૮(^ ⩌ ^)ა <br>
+ mainly known as Yeosin or gis;meep in the internet<br>
  you can call me gis, gipp, or yeo<br>
  meep is my sona's name<br>
  my pupsona's name is gipp! gip for short LOL<br>
