@@ -17,7 +17,7 @@
  
 ![](https://komarev.com/ghpvc/?username=giszwmeeps&abbreviated=true&label=⠀adventurers⠀ˊ꒳ˋ⠀&style=plastic&color=FFCA0A)
 </div>
-<br>
+
 
 ૮(っᵔ◡ᵔ)っ [ata](https://gatewaytoenergy.atabook.org/?page=1) + [prns.cc](https://pronouns.cc/@meepstaracc.io)
 </div>
