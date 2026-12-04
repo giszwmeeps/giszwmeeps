@@ -76,7 +76,7 @@ kinlist |˶˙  ˙ )ﾉﾞ
 <summary>⠀ tomodachi </summary>
 <p>
 
-Ი𐑼 [yourpulchritude](https://github.com/yourpulchritude) 𓋰 [sunstardiamond](https://github.com/SunstarDiamond) 𓋰 [angel0fsloth](https://github.com/angel0fsloth) 𓋰 [muttk1n](https://github.com/muttk1n) 𓋰 [witherhalo](https://github.com/witherhalo) 𓋰 [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!ꉂ ᐡ > ꈊ < ᐡ</sub>  𓏻 [artistleafribbon](https://github.com/ArtistsLeafRibbon) 𓋰 [skylaryeon](https://github.com/skylaryeon) 𓋰 [77crescentmoon](https://github.com/77crescentmoon) 𓋰 [aristophonic](https://github.com/theresonatingpulse) ᰍ  
+⠀⠀⠀[yourpulchritude](https://github.com/yourpulchritude)  [sunstardiamond](https://github.com/SunstarDiamond)  [angel0fsloth](https://github.com/angel0fsloth)  [muttk1n](https://github.com/muttk1n)  [witherhalo](https://github.com/witherhalo)  [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!ꉂ ᐡ > ꈊ < ᐡ</sub>  𓏻 [artistleafribbon](https://github.com/ArtistsLeafRibbon)  [skylaryeon](https://github.com/skylaryeon)  [77crescentmoon](https://github.com/77crescentmoon)  [aristophonic](https://github.com/theresonatingpulse) ᰍ  
 <sub>   +follow backs </sub>  
 
 </details>
