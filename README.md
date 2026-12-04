@@ -51,6 +51,7 @@ i am a <a href="https://en.wikipedia.org/wiki/Boys%27_love_fandom">fujoshi-fudan
 <br>      <br>
 
 <div align="center">
+
 <table>
 <tr>
 <td>
@@ -108,7 +109,9 @@ i have exams. ill do this later
 </td>
 </tr>
 </table>
+
 </div>
+
 <br>
 <div align="center">
 ⊹ ࣪  ˖ ઇ(ㅅ´ ˘ `)ଓ ₊  ˚  ⊹  ♡
