@@ -101,8 +101,11 @@ apologies if i dont see you say hi! if you wish to interact with me/have a comme
 
 <div align="center">
 <details close>
-<summary>⠀ atabook memories </summary>
-i have exams. ill do this later
+<summary>⠀ memories / pictures </summary>
+<br>
+<img width="226" height="128" alt="image" src="https://github.com/user-attachments/assets/3ab7dc41-2c15-4aa7-ae67-8a23f5108444" />
+<br>
+
 
 </details>
 </div>
