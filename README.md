@@ -79,7 +79,7 @@ kinlist |˶˙  ˙ )ﾉﾞ
 <summary>⠀ tomodachi </summary>
 <p>
 
-⠀⠀⠀[yourpulchritude](https://github.com/yourpulchritude)  [sunstardiamond](https://github.com/SunstarDiamond)  [angel0fsloth](https://github.com/angel0fsloth)  [muttk1n](https://github.com/muttk1n)  [witherhalo](https://github.com/witherhalo)  [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!ꉂ ᐡ > ꈊ < ᐡ</sub>  𓏻 [artistleafribbon](https://github.com/ArtistsLeafRibbon)  [skylaryeon](https://github.com/skylaryeon)  [77crescentmoon](https://github.com/77crescentmoon)  [aristophonic](https://github.com/theresonatingpulse)  [feralk9](https://github.com/feralk9) ᰍ  
+⠀⠀⠀[yourpulchritude](https://github.com/yourpulchritude)  [sunstardiamond](https://github.com/SunstarDiamond)  [angel0fsloth](https://github.com/angel0fsloth)  [muttk1n](https://github.com/muttk1n)  [witherhalo](https://github.com/witherhalo)  [pwppy](https://github.com/pwppy) <sub><-CHECKOUT HYR BEAUTIFUL ATA!!!ꉂ ᐡ > ꈊ < ᐡ</sub>  𓏻 [artistleafribbon](https://github.com/ArtistsLeafRibbon)  [skylaryeon](https://github.com/skylaryeon)  [77crescentmoon](https://github.com/77crescentmoon)  [aristophonic](https://github.com/theresonatingpulse)  [feralk9](https://github.com/feralk9)  [prwttypup](https://github.com/prwttypup)ᰍ  
 <sub>   +follow backs </sub>  
 
 </details>
