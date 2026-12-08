@@ -65,7 +65,7 @@ hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡�
 i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
 <br><br>
 i often get distracted or locked out, please forgive me if i ever make mistakes whenever i cant focus (;´ ⌂ `;)
-<br><br>
+<br>
 
 ***
  
