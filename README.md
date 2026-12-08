@@ -59,6 +59,8 @@ i am a <a href="https://en.wikipedia.org/wiki/Boys%27_love_fandom">fujoshi-fudan
 <details>
 <summary> extra info </summary>
 <sub>
+<br>
+ ︵︵︵ ๑ ♡ ๑ ︵︵︵
 <br><br>
  ⠀hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀any pronouns ⠀⠀deredere ⠀⠀minimal/censored swearing  ⠀
 <br><br>
