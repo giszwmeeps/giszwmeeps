@@ -95,7 +95,9 @@ I am usually <i>afk/offtab</i> or have my chat set <b>off</b> (〃´𓎟`〃)  <
 apologies if i dont see you say hi! if you wish to interact with me/have a comment its possible through ata!! <br> <br>
 i love you⠀⠀pon⠀⠀paw⠀⠀ag-ns⠀⠀aii⠀⠀ssc !! <br>
 <sub>i miss you⠀⠀ome⠀⠀dss⠀⠀prismora⠀⠀RN (racoon navy)⠀⠀rcc⠀⠀ginc ⠀⠀come back 2 me.. ｡°(°¯᷄◠¯᷅°)°｡</sub>
-- - -
+
+***
+
 please avoid flashing your horn near me （´∇｀''）my eyes arent that sensitive but it still hurts alot
 i prefer lanterns !!
 i dont have many boundaries, so feel free to cuddle or say hi to me casually!
