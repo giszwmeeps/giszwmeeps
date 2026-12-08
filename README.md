@@ -93,8 +93,8 @@ kinlist |˶˙  ˙ )ﾉﾞ
 <div align="center">
 I am usually <i>afk/offtab</i> or have my chat set <b>off</b> (〃´𓎟`〃)  <br> 
 apologies if i dont see you say hi! if you wish to interact with me/have a comment its possible through ata!! <br> <br>
-i love pon⠀⠀paw⠀⠀ag-ns⠀⠀aii !! <br>
-<sub>i miss you⠀⠀ome⠀⠀dss⠀⠀prismora⠀⠀RN (racoon navy)⠀⠀rcc⠀⠀ssc⠀⠀ginc ⠀⠀come back 2 me ( ;´ - `;)</sub>
+i love you⠀⠀pon⠀⠀paw⠀⠀ag-ns⠀⠀aii⠀⠀ssc !! <br>
+<sub>i miss you⠀⠀ome⠀⠀dss⠀⠀prismora⠀⠀RN (racoon navy)⠀⠀rcc⠀⠀ginc ⠀⠀come back 2 me.. ｡°(°¯᷄◠¯᷅°)°｡</sub>
 </div>
 </details>
 </div>
