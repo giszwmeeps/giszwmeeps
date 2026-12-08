@@ -66,6 +66,9 @@ i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp 
 <br><br>
 i often get distracted or locked out, please forgive me if i ever make mistakes whenever i cant focus (;´ ⌂ `;)
 <br><br>
+
+***
+ 
 kinlist |˶˙  ˙ )ﾉﾞ
 <br><br>
 ⠀ivory (whitepine) ⠀⠀ivan (alnst) ⠀⠀shima (skip&loafer) ⠀⠀chan-woo (turning over a new paw) ⠀⠀shisa (chiikawa) ⠀⠀mei (lmk) 
@@ -92,7 +95,10 @@ kinlist |˶˙  ˙ )ﾉﾞ
 <br>
 <div align="center">
 I am usually <i>afk/offtab</i> or have my chat set <b>off</b> (〃´𓎟`〃)  <br> 
-apologies if i dont see you say hi! if you wish to interact with me/have a comment its possible through ata!! <br> <br>
+apologies if i dont see you say hi! if you wish to interact with me/have a comment its possible through ata!! <br>
+
+***
+
 i love you⠀⠀pon⠀⠀paw⠀⠀ag-ns⠀⠀aii⠀⠀ssc !! <br>
 <sub>i miss you⠀⠀ome⠀⠀dss⠀⠀prismora⠀⠀RN (racoon navy)⠀⠀rcc⠀⠀ginc ⠀⠀come back 2 me.. ｡°(°¯᷄◠¯᷅°)°｡</sub>
 
