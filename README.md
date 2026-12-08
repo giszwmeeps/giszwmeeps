@@ -66,9 +66,10 @@ i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp 
 <br><br>
 i often get distracted or locked out, please forgive me if i ever make mistakes whenever i cant focus (;´ ⌂ `;)
 <br>
+</sub>
 
 ***
- 
+<sub>
 kinlist |˶˙  ˙ )ﾉﾞ<br><br>
 ⠀ivory (whitepine)<br>ivan (alnst)<br>shima (skip&loafer)<br>chan-woo (turning over a new paw)<br>shisa (chiikawa)<br>mei (lmk) 
 <br><br>
