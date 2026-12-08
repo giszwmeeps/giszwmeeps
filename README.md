@@ -60,7 +60,9 @@ i am a <a href="https://en.wikipedia.org/wiki/Boys%27_love_fandom">fujoshi-fudan
 <summary> extra info </summary>
 <sub>
 <br><br>
-hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀deredere ⠀⠀any pronouns ⠀⠀minimal/censored swearing 
+hai im chindo (chinese-indonesian) ⠀⠀any pronouns
+<br><br>
+kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀deredere ⠀⠀minimal/censored swearing 
 <br><br>
 i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
 <br><br>
