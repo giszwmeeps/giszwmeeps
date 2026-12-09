@@ -106,7 +106,7 @@ apologies if i dont see you say hi! if you wish to interact with me/have a comme
 <img width="392" height="297" alt="Screenshot 2026-11-16 024047" src="https://github.com/user-attachments/assets/97bf416b-597f-4f11-983b-d9d7e9cb8791" />
 <br><br>
 
-i love you⠀⠀[pon](https://github.com/gachaponscout)⠀⠀[paw](https://github.com/pawsacrosstheworld)⠀⠀ag-ns⠀⠀aii⠀⠀ssc !! <br>
+i love you⠀⠀[pon](https://github.com/gachaponscout)⠀⠀[paw](https://github.com/pawsacrosstheworld)⠀⠀[ag-ns](https://github.com/AG-NS)⠀⠀<sub> hm: aii⠀⠀ssc </sub> !! <br>
 <sub>i miss you⠀⠀ome⠀⠀dss⠀⠀prismora⠀⠀RN (racoon navy)⠀⠀rcc⠀⠀ginc ⠀⠀come back 2 me.. ｡°(°¯᷄◠¯᷅°)°｡</sub>
 
 ***
