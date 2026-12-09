@@ -12,6 +12,13 @@
 <p align="center">
 <img width="320" height="50" alt="image" src="https://github.com/user-attachments/assets/db1b7470-bf06-4a21-9aa5-4222a59f88e6" />
 </p>
+</details>
+</div>
+<sub> <summary> nominations </summary> </sub>
+<sub> thank you! [THE-TEMPIST](https://github.com/THE-TEMPIST)
+</div>
+</details>
+
 
 <div align="center">
 
