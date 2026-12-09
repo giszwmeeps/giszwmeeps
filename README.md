@@ -160,7 +160,7 @@ i dont have many boundaries, so feel free to cuddle or say hi to me casually!
 
 <div align="center">
 <details close>
-  <summary>  thank you for nominations!  </summary>
+  <summary>⠀ ⠀thank you for nominations!⠀ </summary>
 <br>
  
 [THE-TEMPIST](https://github.com/THE-TEMPIST) [pt-hall-of-media](https://github.com/pt-hall-of-media) <br>
