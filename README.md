@@ -103,7 +103,7 @@ I am usually <i>afk/offtab</i> or have my chat set <b>off</b> (〃´𓎟`〃)  <
 apologies if i dont see you say hi! if you wish to interact with me/have a comment its possible through ata!! <br>
 
 ***
-<img width="492" height="397" alt="Screenshot 2026-11-16 024047" src="https://github.com/user-attachments/assets/97bf416b-597f-4f11-983b-d9d7e9cb8791" />
+<img width="392" height="297" alt="Screenshot 2026-11-16 024047" src="https://github.com/user-attachments/assets/97bf416b-597f-4f11-983b-d9d7e9cb8791" />
 <br>
 i love you⠀⠀pon⠀⠀paw⠀⠀ag-ns⠀⠀aii⠀⠀ssc !! <br>
 <sub>i miss you⠀⠀ome⠀⠀dss⠀⠀prismora⠀⠀RN (racoon navy)⠀⠀rcc⠀⠀ginc ⠀⠀come back 2 me.. ｡°(°¯᷄◠¯᷅°)°｡</sub>
