@@ -148,6 +148,6 @@ i dont have many boundaries, so feel free to cuddle or say hi to me casually!
 </div>
 <div align="center">
  
-<sub>sketch made by [@dinasour.s](https://www.tiktok.com/@dinasour030?lang=en) on tt</sub>
+<sub>sketch commisioned and made by [@dinasour.s](https://www.tiktok.com/@dinasour030?lang=en) on tt</sub>
 
 </div>
