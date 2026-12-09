@@ -14,16 +14,6 @@
 </p>
 
 <div align="center">
-<details close>
-  <summary>  thank you for nominations!  </summary>
-<br>
- 
-[THE-TEMPIST](https://github.com/THE-TEMPIST) <br>
-</details>
-</div>
-<br>
-
-<div align="center">
 
 <div align="center">
  
@@ -166,3 +156,14 @@ i dont have many boundaries, so feel free to cuddle or say hi to me casually!
 <sub>sketch commisioned and made by [@dinasour.s](https://www.tiktok.com/@dinasour030?lang=en) on tt</sub>
 
 </div>
+<br>
+
+<div align="center">
+<details close>
+  <summary>  thank you for nominations!  </summary>
+<br>
+ 
+[THE-TEMPIST](https://github.com/THE-TEMPIST) <br>
+</details>
+</div>
+<br>
