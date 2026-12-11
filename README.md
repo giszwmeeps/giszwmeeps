@@ -73,7 +73,7 @@ i often get distracted or locked out, please forgive me if i ever make mistakes 
 ***
 <sub>
 kinlist |˶˙  ˙ )ﾉﾞ<br><br>
-⠀ivory (whitepine)⠀ ivan (alnst)⠀ shima (skip&loafer) <br> chan-woo (turning over a new paw)⠀ shisa (chiikawa)⠀ mei (lmk)⠀ reze (csm) 
+⠀ivory (whitepine)⠀ ivan (alnst)⠀ shima (skip&loafer) <br> chan-woo (turning over a new paw)⠀ shisa (chiikawa) <br> mei (lmk)⠀ reze (csm) 
 <br><br>
 ︵︵︵︵︵︵︵︵︵︵︵
 <br>
