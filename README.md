@@ -87,11 +87,11 @@ kinlist |˶˙  ˙ )ﾉﾞ<br><br>
 <summary>⠀ tomodachi </summary>
 <p>
 
-<sub>starwing duo⠀⠀[yourpulchritude](https://github.com/yourpulchritude) <br><br>
-my no1 goat [angel0fsloth](https://github.com/angel0fsloth)<br><br>
-dogs & puppies [muttk1n](https://github.com/muttk1n)  [feralk9](https://github.com/feralk9) <br>  [angwlpup](https://github.com/angwlpup)  [pwppy](https://github.com/pwppy) ꉂ ᐡ > ꈊ < ᐡ <br><br> 
- coolin down w [aristophonic](https://github.com/theresonatingpulse) <br><br>
-[artistleafribbon](https://github.com/ArtistsLeafRibbon)⠀⠀⠀[sunstardiamond](https://github.com/SunstarDiamond)⠀⠀ [witherhalo](https://github.com/witherhalo)⠀⠀⠀[skylaryeon](https://github.com/skylaryeon)⠀⠀⠀[77crescentmoon](https://github.com/77crescentmoon)   </sub>
+<sub>starwing duo⠀⠀[yeosin](https://github.com/yourpulchritude) <br><br>
+my no1 goat [angel](https://github.com/angel0fsloth)<br><br>
+dogs & puppies [nick](https://github.com/muttk1n)  [ren](https://github.com/feralk9) <br>  [sora](https://github.com/angwlpup)  [kiki](https://github.com/pwppy) ꉂ ᐡ > ꈊ < ᐡ <br><br> 
+ coolin down w [aristo](https://github.com/theresonatingpulse) <br><br>
+[mizuki!!](https://github.com/ArtistsLeafRibbon)⠀⠀⠀[coe](https://github.com/SunstarDiamond)⠀⠀ [skye](https://github.com/witherhalo)⠀⠀⠀[skylar](https://github.com/skylaryeon)⠀⠀⠀[grunkle stan](https://github.com/77crescentmoon)   </sub>
 <sub>   +follow backs </sub>  
 
 </details>
