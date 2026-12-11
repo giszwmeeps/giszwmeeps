@@ -91,7 +91,7 @@ kinlist |˶˙  ˙ )ﾉﾞ<br><br>
 my no1 goat [angel](https://github.com/angel0fsloth)<br><br>
 dogs & puppies [nick](https://github.com/muttk1n)  [ren](https://github.com/feralk9) <br>  [sora](https://github.com/angwlpup)  [kiki](https://github.com/pwppy) ꉂ ᐡ > ꈊ < ᐡ <br><br> 
  coolin down w [aristo](https://github.com/theresonatingpulse) <br><br>
-[mizuki!!](https://github.com/ArtistsLeafRibbon)⠀⠀⠀[coe](https://github.com/SunstarDiamond)⠀⠀ [skye](https://github.com/witherhalo)⠀⠀⠀[skylar](https://github.com/skylaryeon)⠀⠀⠀[grunkle stan](https://github.com/77crescentmoon)   </sub>
+[mizuki!!](https://github.com/ArtistsLeafRibbon)⠀⠀⠀[coe](https://github.com/SunstarDiamond)⠀⠀⠀[skye](https://github.com/witherhalo)⠀⠀⠀[skylar](https://github.com/skylaryeon)⠀⠀⠀[grunkle stan](https://github.com/77crescentmoon)   </sub> <br>
 <sub>   +follow backs </sub>  
 
 </details>
