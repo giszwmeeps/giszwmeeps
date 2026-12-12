@@ -133,6 +133,8 @@ i dont have many boundaries, so feel free to cuddle or say hi to me casually!
 <br>
 <img width="247" height="129" alt="image" src="https://github.com/user-attachments/assets/7d203438-c5ec-4ff3-bffa-25767aa56e5d" />
 <br>
+<img width="263" height="257" alt="Screenshot 2026-12-12 143754" src="https://github.com/user-attachments/assets/82770f28-837d-4874-a7ac-cb84e14887a2" />
+<br>
 
 
 </details>
