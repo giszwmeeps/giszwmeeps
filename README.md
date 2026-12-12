@@ -112,7 +112,7 @@ apologies if i dont see you say hi! if you wish to interact with me/have a comme
 <br><br>
 
 i love you⠀⠀[pon](https://github.com/gachaponscout)⠀⠀[paw](https://github.com/pawsacrosstheworld)⠀⠀[ag-ns](https://github.com/AG-NS)⠀⠀<sub> hm: sms⠀⠀ssc </sub>⠀⠀!! <br>
-<sub>i miss you⠀⠀ome⠀⠀dss⠀⠀cb⠀⠀prismora⠀⠀RN (racoon navy)⠀⠀rcc⠀⠀ginc ⠀⠀come back 2 me.. ｡°(°¯᷄◠¯᷅°)°｡</sub>
+<sub>i miss you⠀⠀<b>ome</b>⠀⠀dss⠀⠀cb⠀⠀prismora⠀⠀RN (racoon navy)⠀⠀rcc⠀⠀ginc ⠀⠀come back 2 me.. ｡°(°¯᷄◠¯᷅°)°｡</sub>
 
 ***
 
