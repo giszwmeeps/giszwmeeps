@@ -61,9 +61,9 @@ i am a <a href="https://en.wikipedia.org/wiki/Boys%27_love_fandom">fujoshi-fudan
 <sub>
 <br>
 <img width="200" alt="image.png" src="https://file.garden/akYaQ2-4jQshKuiC/rageerraer.png" /> <br>
- 
+ ⠀⠀
 <sub> art by [angel](https://github.com/angel0fsloth) </sub> <br>
- 
+⠀⠀
  ︵︵︵ ๑ ♡ ๑ ︵︵︵
 <br><br>
  ⠀hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀any pronouns ⠀⠀deredere ⠀⠀minimal/censored swearing  ⠀
