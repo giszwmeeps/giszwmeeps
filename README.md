@@ -61,7 +61,7 @@ i am a <a href="https://en.wikipedia.org/wiki/Boys%27_love_fandom">fujoshi-fudan
 <sub>
 <br>
  
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/cad16c65-0b13-4b6f-ac8f-872704a78ee6" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/cad16c65-0b13-4b6f-ac8f-872704a78ee6" /> <br>
  
  ︵︵︵ ๑ ♡ ๑ ︵︵︵
 <br><br>
