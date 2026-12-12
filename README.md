@@ -129,7 +129,7 @@ i dont have many boundaries, so feel free to cuddle or say hi to me casually!
 <details close>
 <summary>⠀ memories / pictures </summary>
 <br>
-<img align="right" width="50%"" width="263" height="257" alt="Screenshot 2026-12-12 143754" src="https://github.com/user-attachments/assets/82770f28-837d-4874-a7ac-cb84e14887a2" />
+<img align="right" width="50%"" alt="Screenshot 2026-12-12 143754" src="https://github.com/user-attachments/assets/82770f28-837d-4874-a7ac-cb84e14887a2" />
 <br>
 <img width="45%" height="128" alt="image" src="https://github.com/user-attachments/assets/3ab7dc41-2c15-4aa7-ae67-8a23f5108444" />
 <br>
