@@ -60,9 +60,7 @@ i am a <a href="https://en.wikipedia.org/wiki/Boys%27_love_fandom">fujoshi-fudan
 <summary> extra info </summary>
 <sub>
 <br>
- 
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/cad16c65-0b13-4b6f-ac8f-872704a78ee6" /> <br>
- 
+<img width="364" height="233" alt="image" src="https://github.com/user-attachments/assets/1cb5144b-314c-4268-b481-dd9319794664" /> <br>
  ︵︵︵ ๑ ♡ ๑ ︵︵︵
 <br><br>
  ⠀hai im chindo (chinese-indonesian) ⠀⠀kemonomimi/inumimi/ryumimi ૮₍´｡ᵔ ꈊ ᵔ｡`₎ა ⠀⠀any pronouns ⠀⠀deredere ⠀⠀minimal/censored swearing  ⠀
