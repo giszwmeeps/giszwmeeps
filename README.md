@@ -88,11 +88,11 @@ kinlist |˶˙  ˙ )ﾉﾞ<br><br>
 <summary>⠀ tomodachi </summary>
 <p>
 
-<sub> starwing </sub> duo⠀[yeosin](https://github.com/yourpulchritude) <br><br>
-<sub> <i>THE</i> goat </sub> [angel](https://github.com/angel0fsloth) <br><br>
-<sub>dogs & puppies</sub> <br> [nick](https://github.com/muttk1n)  [ren](https://github.com/feralk9) <br>  [sora](https://github.com/angwlpup)  [kiki](https://github.com/pwppy) <br> ꉂ ᐡ > ꈊ < ᐡ <br><br>
- coolin down w [aristo](https://github.com/theresonatingpulse) <br> <br>
-my GOATS <br> [mizuki!!](https://github.com/ArtistsLeafRibbon)⠀⠀[coe](https://github.com/SunstarDiamond)⠀⠀[skye](https://github.com/witherhalo)⠀⠀[skylar](https://github.com/skylaryeon)⠀⠀[grunkle stan](https://github.com/77crescentmoon)⠀⠀[overseer](https://github.com/corruptedscall)⠀⠀[a(e)ther](https://github.com/fratgojo)⠀⠀[caeli](https://github.com/altruistdeviil)⠀⠀[kanna](https://github.com/ilovesua)   <br>
+<sub> starwing duo </sub>⠀[yeosin](https://github.com/yourpulchritude) <br><br>
+<sub> <i>THE</i> goat </sub>⠀[angel](https://github.com/angel0fsloth) <br><br>
+<sub>dogs & puppies</sub> <br> [nick](https://github.com/muttk1n)⠀[ren](https://github.com/feralk9) <br>  [sora](https://github.com/angwlpup)⠀[kiki](https://github.com/pwppy) <br> ꉂ ᐡ > ꈊ < ᐡ <br><br>
+<sub> coolin down w </sub> [aristo](https://github.com/theresonatingpulse) <br> <br>
+<sub>my GOATS</sub> <br> [mizuki!!](https://github.com/ArtistsLeafRibbon)⠀⠀[coe](https://github.com/SunstarDiamond)⠀⠀[skye](https://github.com/witherhalo)⠀⠀[skylar](https://github.com/skylaryeon)⠀⠀[grunkle stan](https://github.com/77crescentmoon)⠀⠀[overseer](https://github.com/corruptedscall)⠀⠀[a(e)ther](https://github.com/fratgojo)⠀⠀[caeli](https://github.com/altruistdeviil)⠀⠀[kanna](https://github.com/ilovesua)   <br>
 <sub><sub>   +follow backs </sub></sub>  
 
 </details>
