@@ -147,7 +147,7 @@ i dont have many boundaries, so feel free to cuddle or say hi to me casually!
 <br>
 <div align="center">
  
- [![Typing SVG](https://readme-typing-svg.demolab.com?font=Cossette+Titre&size=30&pause=1000&duration=3000&color=bdf556&center=true&vCenter=true&width=620&lines=There+are+hundreds,+if+not+thousands+of+flowers+in+the+world.;Comparing+a+peony+to+a+bellflower+is+pointless.;Who+has+the+right+to+judge+which+is+more+beautiful?)](https://git.io/typing-svg) </div>
+ [![Typing SVG](https://readme-typing-svg.demolab.com?font=Cossette+Titre&size=30&weight=300&pause=1000&duration=2000&color=bdf556&center=true&vCenter=true&width=620&lines=There+are+hundreds,+if+not+thousands+of+flowers+in+the+world.;Comparing+a+peony+to+a+bellflower+is+pointless.;Who+has+the+right+to+judge+which+is+more+beautiful?)](https://git.io/typing-svg) </div>
 
 <div align="center">
 ⊹ ࣪  ˖ ઇ(ㅅ´ ˘ `)ଓ ₊  ˚  ⊹  ♡
