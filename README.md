@@ -90,6 +90,7 @@ kinlist |˶˙  ˙ )ﾉﾞ<br><br>
 
 <sub> starwing duo </sub>⠀[yeosin](https://github.com/yourpulchritude) <br><br>
 <sub> <i>THE</i> goat </sub>⠀[angel](https://github.com/angel0fsloth) <br><br>
+<sub> they dont have a fricking github IHATE </sub> <br> blue & ketu <br> <br>
 <sub>dogs & puppies</sub> <br> [nick](https://github.com/muttk1n)⠀[ren](https://github.com/feralk9) <br>  [sora](https://github.com/angwlpup)⠀[kiki](https://github.com/pwppy) <br> ꉂ ᐡ > ꈊ < ᐡ <br><br>
 <sub> coolin down w </sub>⠀[aristo](https://github.com/theresonatingpulse) <br> <br>
 <sub> hey.YOU. </sub>⠀[skye](https://github.com/witherhalo) <br> <br>
