@@ -68,6 +68,8 @@ i am a <a href="https://en.wikipedia.org/wiki/Boys%27_love_fandom">fujoshi-fudan
 i love burgers ⠀⠀ ⠀⠀i have kind and wonderful friends ⠀⠀ ⠀⠀enfp ⠀⠀ ⠀⠀unsure how to find my typology,, help mee!!
 <br><br>
 i often get distracted or locked out, please forgive me if i ever make mistakes whenever i cant focus (;´ ⌂ `;)
+<br><br>
+i often act childish, please let me know if anything makes you uncomfortable !! i'll do my best to fix my behavior.
 <br>
 </sub>
 
